@@ -1,0 +1,47 @@
+menu "PID Controller Configuration"
+
+    config BROKER_URL
+        string "MQTT Broker URL"
+        default "mqtt://broker.hivemq.com"
+
+    config MQTT_TOPIC_PREFIX
+        string "MQTT Topic Prefix"
+        default "/pid/node/esp32"
+
+    config ESP_WIFI_SSID
+        string "WiFi SSID"
+        default "AREA1"
+
+    config ESP_WIFI_PASSWORD
+        string "WiFi Password"
+        default "P4ssword@01"
+
+    config ESP_MAXIMUM_RETRY
+        int "WiFi Max Retry"
+        default 5
+
+    config PID_DEFAULT_KP_X100
+        int "Default Kp x100 (e.g. 200 = 2.00)"
+        default 200
+
+    config PID_DEFAULT_KI_X100
+        int "Default Ki x100 (e.g. 50 = 0.50)"
+        default 50
+
+    config PID_DEFAULT_KD_X100
+        int "Default Kd x100 (e.g. 10 = 0.10)"
+        default 10
+
+    config PID_DEFAULT_SETPOINT
+        int "Default Setpoint (°C)"
+        default 50
+
+    config ALARM_THRESHOLD_HIGH
+        int "Alarm HIGH threshold (°C)"
+        default 85
+
+    config ALARM_THRESHOLD_LOW
+        int "Alarm LOW threshold (°C)"
+        default 5
+
+endmenu

@@ -1,0 +1,26 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "rtos_handles.c"
+        "wifi_manager.c"
+        "mqtt_manager.c"
+        "pid_controller.c"
+        "process_model.c"
+        "control_task.c"
+        "alarm_manager.c"
+        "logger_task.c"
+        "system_monitor.c"
+    INCLUDE_DIRS
+        "."
+    REQUIRES
+        nvs_flash
+        esp_wifi
+        esp_event
+        esp_netif
+        mqtt
+        spiffs
+        esp_system
+        esp_timer
+        freertos
+        log
+)
